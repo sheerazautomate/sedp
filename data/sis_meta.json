@@ -1,24 +1,19 @@
 {
-  "fetched_at_utc": "2026-11-29T15:02:36Z",
-  "fetched_at_pkt": "2026-11-29 08:02 PM PKT",
-  "ref_date_pkt": "2026-11-29",
-  "sync_type": "sync",
+  "fetched_at_utc": "2026-11-29T22:48:38Z",
+  "fetched_at_pkt": "2026-11-30 03:48 AM PKT",
+  "ref_date_pkt": "2026-11-30",
+  "sync_type": "reference",
   "source": "sis.pesrp.edu.pk dashboard_revamp/get_gender_summary_pie",
-  "rows": 38127,
+  "rows": 38128,
   "requested": 38128,
-  "failed": 1,
+  "failed": 0,
   "unmapped": 6,
   "dtms_refreshed": 217,
-  "reference_adjusted": 217,
+  "reference_adjusted": 0,
   "skipped_statuses": {
     "missing": 6
   },
   "workers": 6,
-  "bytes": 2455406,
-  "failure_examples": [
-    {
-      "emis": "37110116",
-      "error": "HTTPSConnectionPool(host='sis.pesrp.edu.pk', port=443): Read timed out. (read timeout=10)"
-    }
-  ]
+  "bytes": 2455468,
+  "failure_examples": []
 }
