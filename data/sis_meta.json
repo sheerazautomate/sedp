@@ -1,7 +1,7 @@
 {
-  "fetched_at_utc": "2026-12-03T09:42:59Z",
-  "fetched_at_pkt": "2026-12-03 02:42 PM PKT",
-  "ref_date_pkt": "2026-12-03",
+  "fetched_at_utc": "2026-12-04T07:50:12Z",
+  "fetched_at_pkt": "2026-12-04 12:50 PM PKT",
+  "ref_date_pkt": "2026-12-04",
   "sync_type": "reference",
   "source": "sis.pesrp.edu.pk dashboard_revamp/get_gender_summary_pie",
   "rows": 38128,
@@ -14,6 +14,6 @@
     "missing": 6
   },
   "workers": 6,
-  "bytes": 2445758,
+  "bytes": 2445757,
   "failure_examples": []
 }
