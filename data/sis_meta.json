@@ -1,24 +1,19 @@
 {
-  "fetched_at_utc": "2026-12-18T09:52:33Z",
-  "fetched_at_pkt": "2026-12-18 02:52 PM PKT",
-  "ref_date_pkt": "2026-12-18",
-  "sync_type": "sync",
+  "fetched_at_utc": "2026-12-18T21:40:30Z",
+  "fetched_at_pkt": "2026-12-19 02:40 AM PKT",
+  "ref_date_pkt": "2026-12-19",
+  "sync_type": "reference",
   "source": "sis.pesrp.edu.pk dashboard_revamp/get_gender_summary_pie",
-  "rows": 38127,
+  "rows": 38128,
   "requested": 38128,
-  "failed": 1,
+  "failed": 0,
   "unmapped": 6,
   "dtms_refreshed": 217,
-  "reference_adjusted": 217,
+  "reference_adjusted": 0,
   "skipped_statuses": {
     "missing": 6
   },
   "workers": 6,
-  "bytes": 2445692,
-  "failure_examples": [
-    {
-      "emis": "34340659",
-      "error": "HTTPSConnectionPool(host='sis.pesrp.edu.pk', port=443): Max retries exceeded with url: /dashboard/get_dtms_by_emis_code?s_id_emis_code=37120015 (Caused by ConnectTimeoutError(<HTTPSConnection(host='sis.pesrp.edu.pk', port=443) at 0x7307f053"
-    }
-  ]
+  "bytes": 2445756,
+  "failure_examples": []
 }
