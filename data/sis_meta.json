@@ -1,19 +1,60 @@
 {
-  "fetched_at_utc": "2026-12-21T00:57:37Z",
-  "fetched_at_pkt": "2026-12-21 05:57 AM PKT",
+  "fetched_at_utc": "2026-12-21T07:50:12Z",
+  "fetched_at_pkt": "2026-12-21 12:50 PM PKT",
   "ref_date_pkt": "2026-12-21",
   "sync_type": "sync",
   "source": "sis.pesrp.edu.pk dashboard_revamp/get_gender_summary_pie",
-  "rows": 38128,
+  "rows": 38086,
   "requested": 38128,
-  "failed": 0,
+  "failed": 42,
   "unmapped": 6,
-  "dtms_refreshed": 217,
-  "reference_adjusted": 217,
+  "dtms_refreshed": 216,
+  "reference_adjusted": 216,
   "skipped_statuses": {
     "missing": 6
   },
   "workers": 6,
-  "bytes": 2445761,
-  "failure_examples": []
+  "bytes": 2442972,
+  "failure_examples": [
+    {
+      "emis": "37150020",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    },
+    {
+      "emis": "37160309",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    },
+    {
+      "emis": "31120074",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    },
+    {
+      "emis": "31150186",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    },
+    {
+      "emis": "31120461",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    },
+    {
+      "emis": "31140604",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    },
+    {
+      "emis": "31150268",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    },
+    {
+      "emis": "31230255",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    },
+    {
+      "emis": "31260457",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    },
+    {
+      "emis": "31240322",
+      "error": "500 Server Error: Internal Server Error for url: https://sis.pesrp.edu.pk/dashboard/get_dtms_by_emis_code?s_id_emis_code=37130015"
+    }
+  ]
 }
