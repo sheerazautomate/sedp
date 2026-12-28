@@ -1,0 +1,44 @@
+name: Fetch SIS school roster
+
+# One-off utility: pulls the public SIS "schools progress stats" CSV
+# (https://sis.pesrp.edu.pk/dashboard/download_schools_progress_stats), which
+# lists every school currently in SIS, and extracts just the School EMIS column
+# as a sorted, one-per-line artifact (sis-roster-emis). Used to reconcile the
+# hardcoded Grades base list (data/enrollment.csv) against the live SIS roster.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  roster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Download SIS schools progress stats
+        run: |
+          curl -sS -m 180 \
+            -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" \
+            -e "https://sis.pesrp.edu.pk/" \
+            -o /tmp/sis.csv \
+            "https://sis.pesrp.edu.pk/dashboard/download_schools_progress_stats"
+          wc -l /tmp/sis.csv
+          python3 - <<'PY'
+          import csv
+          lines = open('/tmp/sis.csv', encoding='utf-8', errors='replace').read().splitlines()
+          start = next((i for i, l in enumerate(lines) if l.startswith('District,')), None)
+          if start is None:
+              raise SystemExit("ERROR: SIS CSV did not contain the expected header row (got a login page?)")
+          r = csv.DictReader(lines[start:])
+          emis = sorted({ (row.get('School EMIS') or '').strip()
+                          for row in r if (row.get('School EMIS') or '').strip() })
+          with open('sis_emis.txt', 'w', encoding='utf-8') as out:
+              out.write('\n'.join(emis) + '\n')
+          print('SIS schools in roster:', len(emis))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sis-roster-emis
+          path: sis_emis.txt
