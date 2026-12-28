@@ -35627,9 +35627,9 @@
 {"emis_code": "33310005", "district_id": "35", "tehsil_id": "31", "markaz_id": "3227", "school_id": "18493", "emis_code_api": "33310005", "status": "ok"}
 {"emis_code": "33330030", "district_id": "35", "tehsil_id": "126", "markaz_id": "3230", "school_id": "19246", "emis_code_api": "33330030", "status": "ok"}
 {"emis_code": "33320009", "district_id": "35", "tehsil_id": "54", "markaz_id": "3228", "school_id": "18839", "emis_code_api": "33320009", "status": "ok"}
-{"emis_code": "33410248", "status": "ok"}
-{"emis_code": "33430058", "status": "ok"}
-{"emis_code": "34110321", "status": "ok"}
-{"emis_code": "34410357", "status": "ok"}
-{"emis_code": "39310748", "status": "ok"}
-{"emis_code": "31310007", "status": "ok"}
+{"emis_code": "33410248", "district_id": "6", "tehsil_id": "10", "markaz_id": "3754", "school_id": "19752", "emis_code_api": "33410248", "status": "ok"}
+{"emis_code": "33430058", "district_id": "6", "tehsil_id": "69", "markaz_id": "1188", "school_id": "20153", "emis_code_api": "33430058", "status": "ok"}
+{"emis_code": "34110321", "district_id": "9", "tehsil_id": "33", "markaz_id": "4791", "school_id": "20635", "emis_code_api": "34110321", "status": "ok"}
+{"emis_code": "34410357", "district_id": "25", "tehsil_id": "86", "markaz_id": "6549", "school_id": "25744", "emis_code_api": "34410357", "status": "ok"}
+{"emis_code": "39310748", "district_id": "26", "tehsil_id": "23", "markaz_id": "6142", "school_id": "52889", "emis_code_api": "39310748", "status": "ok"}
+{"emis_code": "31310007", "district_id": "28", "tehsil_id": "61", "markaz_id": "3134", "school_id": "4470", "emis_code_api": "31310007", "status": "ok"}
