@@ -1,19 +1,17 @@
 {
-  "fetched_at_utc": "2026-12-27T20:10:05Z",
-  "fetched_at_pkt": "2026-12-28 01:10 AM PKT",
+  "fetched_at_utc": "2026-12-28T06:59:17Z",
+  "fetched_at_pkt": "2026-12-28 11:59 AM PKT",
   "ref_date_pkt": "2026-12-28",
-  "sync_type": "reference",
+  "sync_type": "sync",
   "source": "sis.pesrp.edu.pk dashboard_revamp/get_gender_summary_pie",
-  "rows": 35629,
-  "requested": 35629,
+  "rows": 35635,
+  "requested": 35635,
   "failed": 0,
-  "unmapped": 6,
-  "dtms_refreshed": 217,
-  "reference_adjusted": 0,
-  "skipped_statuses": {
-    "missing": 6
-  },
+  "unmapped": 0,
+  "dtms_refreshed": 195,
+  "reference_adjusted": 195,
+  "skipped_statuses": {},
   "workers": 6,
-  "bytes": 2445753,
+  "bytes": 2296005,
   "failure_examples": []
 }
